@@ -3,6 +3,7 @@ name: Cowen metrics (daily)
 on:
   schedule:
     - cron: '0 13 * * *'   # 13:00 UTC = 7:00 AM CST (8:00 AM during CDT)
+    - cron: '30 22 * * 4'  # Thursdays 22:30 UTC = 4:30 PM CST, after the Fed posts H.4.1 (Consorti watchlist)
   workflow_dispatch: {}
 
 permissions:
@@ -25,12 +26,14 @@ jobs:
           python-version: '3.12'
       - name: Fetch metrics and write data/cowen.json
         run: python3 scripts/cowen_metrics.py
+      - name: Fetch Consorti watchlist metrics and write data/consorti.json
+        run: python3 scripts/consorti_metrics.py
       - name: Commit only if data changed (rebase first so board.json edits are never overwritten)
         run: |
-          if git diff --quiet -- data/cowen.json; then echo "No change in data/cowen.json"; exit 0; fi
+          if git diff --quiet -- data/cowen.json data/consorti.json && [ -z "$(git ls-files --others --exclude-standard data)" ]; then echo "No change in data files"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/cowen.json
+          git add data/cowen.json data/consorti.json
           git commit -m "Cowen metrics: daily update"
           for i in 1 2 3 4 5; do
             git pull --rebase --autostash origin main && git push origin HEAD:main && exit 0

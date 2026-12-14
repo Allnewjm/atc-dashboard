@@ -2,3 +2,4 @@
 data.json
 *private*
 calendar_raw.json
+__pycache__/

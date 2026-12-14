@@ -1,7 +1,8 @@
 /* COWEN tab: Benjamin Cowen's Bitcoin-bottom framework tracker. Analysis only, not a forecast.
    Reads data/cowen.json (written daily by .github/workflows/cowen-metrics.yml) and data/cowen-calendar.json.
    "Refresh" re-fetches the browser-friendly feeds (CoinGecko, DefiLlama, bitcoin-data.com, alternative.me);
-   Yahoo (DXY, gold) and FRED (liquidity) values always come from the daily job. No tokens are used here. */
+   Yahoo (DXY, gold) and FRED (liquidity) values always come from the daily job. No tokens are used here.
+   Also hosts the Joe Consorti watchlist section (consorti.js, data/consorti.json), added Dec 13, 2026. */
 (function () {
   'use strict';
   const WF_URL = 'https://github.com/Allnewjm/atc-dashboard/actions/workflows/cowen-metrics.yml';
@@ -109,11 +110,13 @@ ${body}${chartHtml || ''}${(metrics || []).map(([m, lab]) => src(m, lab)).join('
     const klState = kl.weeklyCloseBelow ? ['red', 'Weekly close BELOW $60K: Cowen\'s "lower lows" branch'] : btc.value && btc.value < t.keyLevel ? ['warn', 'Trading below $60K intraweek; watch the weekly close'] : ['warn', 'Holding above $60K (amber: within his danger zone)'];
     const histBtc = (btc.history || []).slice(); if (btc.live && btc.value) histBtc.push([new Date().toISOString().slice(0, 10), btc.value]);
     const liveNote = REFRESHED ? `Refreshed ${fmtCT(REFRESHED)} (browser feeds). ` : '';
+    const consortiHtml = window.cwConsorti ? window.cwConsorti.html({esc, usd, num, pct, fmtDay, fmtCT, M, chart, lastN}) : '';
     v.innerHTML = `
 <div class="cw-head"><div><h3 style="margin-top:0">COWEN · BITCOIN-BOTTOM FRAMEWORK</h3>
 <p class="cw-disc">Tracks the signals <b>Benjamin Cowen</b> uses in "Bitcoin: The Bull's Dilemma" (Nov 18, 2026). <b>Analysis only, not a forecast and not advice.</b> Thresholds are his framing, not proven rules.</p>
 <p class="small">Daily data job: ${fmtCT(D.generatedAt)} · ${esc(liveNote)}<span id="cw-status">${esc(FEEDLOG.join(' · '))}</span></p></div>
 <div class="cw-actions"><button id="cw-refresh"${BUSY ? ' disabled' : ''}>${BUSY ? 'Refreshing…' : '↻ Refresh'}</button>
+<button id="cw-jump" type="button" title="Jump to the Joe Consorti watchlist section">↓ Consorti watchlist</button>
 <a class="cw-full" href="${WF_URL}" target="_blank" rel="noopener">Full refresh (GitHub) ↗</a>
 <div class="small cw-help">↻ Refresh re-fetches the live browser feeds now (BTC, USDT share, stablecoins, on-chain at most hourly, Fear &amp; Greed). DXY, gold and Fed liquidity come from the daily job. For a full refresh, open the GitHub link, click <b>Run workflow</b> (signed in), and reload this page a minute or two after it finishes.</div></div></div>
 
@@ -165,6 +168,7 @@ ${chart([{name: 'BTC', color: '#39ff8f', data: lastN(histBtc, 365)}, {name: 'Bal
 <div><h3>USDT DOMINANCE</h3>${chart([{name: 'USDT %', color: '#57c7ff', data: lastN(ud.history, 365)}], {fmt: v => v.toFixed(2) + '%'})}</div>
 </div>
 
+${consortiHtml}
 <h3>CALENDAR (HAND-EDITED)</h3>${calendar()}
 
 <h3>SOURCES AND FRESHNESS</h3><table class="cw-src"><tr><th>Metric</th><th>Value</th><th>As of</th><th>Status</th><th>Source</th></tr>
@@ -173,6 +177,7 @@ ${['btc', 'stablecoins', 'usdtDominance', 'dxy', 'netLiquidity', 'gold', 'mvrvZ'
   return `<tr><td>${esc(LBL[k] || m.label || k)}</td><td>${esc(m.value == null ? '—' : num(m.value, m.value > 1000 || k === 'fearGreed' ? 0 : 2))}</td><td>${fmtDay(m.asOf)}</td><td>${badge(m)}${m.stale ? ' <span class="red small">no good fetch for 3+ days</span>' : ''}${m.error ? ` <span class="small" title="${esc(m.error)}">last fetch failed</span>` : ''}</td><td><a href="${esc(m.sourceUrl || '#')}" target="_blank" rel="noopener">${esc(m.source || '')}</a></td></tr>`; }).join('')}
 </table><p class="small">Stale = no successful fetch for more than ${t.staleDays || 3} days (last good value kept). On-chain MVRV Z, realized and STH realized prices lag about 7 days on bitcoin-data.com's free tier. "Balanced price" approximates Cowen's "balance price". Gold "turned up" = close above its 50-day average after a 5%+ drawdown within the last 60 sessions.</p>`;
     $('#cw-refresh').onclick = refresh;
+    const jb = $('#cw-jump'); if (jb) jb.onclick = () => { const t = document.getElementById('cw-consorti'); if (t) t.scrollIntoView({behavior: 'smooth', block: 'start'}); };
   }
 
   function calendar() {
@@ -221,7 +226,7 @@ ${(CAL.notes || []).map(n => `<div class="ev"><b>${esc(n.title)}</b><div class="
 
   async function load() {
     try {
-      const [d, c] = await Promise.all([j('data/cowen.json?t=' + Date.now()), j('data/cowen-calendar.json?t=' + Date.now()).catch(() => null)]);
+      const [d, c] = await Promise.all([j('data/cowen.json?t=' + Date.now()), j('data/cowen-calendar.json?t=' + Date.now()).catch(() => null), window.cwConsorti ? window.cwConsorti.load() : null]);
       D = d; CAL = c;
     } catch (e) { console.warn('cowen load failed', e); }
     LOADED = true; render();

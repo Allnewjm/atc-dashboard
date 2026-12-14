@@ -101,3 +101,14 @@ input,select{background:#020a06;color:#cfeedd;border:1px solid var(--g2);border-
 .cw-tip{position:absolute;left:0;top:calc(100% + 6px);z-index:20;width:min(22em,calc(100vw - 32px));background:#0a2418;border:1px solid var(--g2);border-radius:4px;padding:10px 12px;font:12px/1.45 ui-sans-serif,system-ui,sans-serif;font-weight:400;letter-spacing:0;text-transform:none;color:#cfeedd;box-shadow:0 8px 24px rgba(0,0,0,.45);text-align:left}
 .cw-tip[hidden]{display:none !important}
 @media(max-width:640px){.cw-src{display:block;overflow-x:auto}.cw-actions{align-items:flex-start}.cw-actions .cw-help{text-align:left}}
+
+/* CONSORTI watchlist section (COWEN tab) */
+.cs-pill{display:inline-block;font-size:10px;font-weight:700;letter-spacing:1px;border:1px solid currentColor;border-radius:3px;padding:1px 6px;margin:2px 0 4px}
+.cs-neu{color:var(--blue)}.cs-nofeed{color:var(--amb)}
+.cs-card.bullish{border-color:var(--g2)}.cs-card.bearish{border-color:#5a2020}.cs-card.nofeed,.cs-card.awaiting{border-color:#5a4a1a}
+.cs-why{margin:4px 0;color:#9fc7b0}
+.cs-stages{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:10px 0}
+.cs-stage{background:var(--panel);border:1px solid #12402a;border-radius:4px;padding:8px 10px}.cs-stage.done b{color:var(--g)}.cs-stage.todo b{color:var(--amb)}
+.cs-tbl td a{color:var(--blue)}.cs-card .cw-chart{margin-top:4px}
+@media(max-width:640px){.cs-tbl{display:block;overflow-x:auto}}
+
