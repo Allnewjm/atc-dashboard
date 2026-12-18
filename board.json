@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 84,
-  "updatedAt": "2026-12-18T13:54:29Z",
+  "revision": 85,
+  "updatedAt": "2026-12-18T15:13:27Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -323,21 +323,21 @@
     {
       "id": "#77",
       "title": "Finalize the Volt title transfer to Diana",
-      "status": "in-progress",
-      "legacyStatus": "NOW",
+      "status": "done",
       "duration": {
         "value": 4,
         "unit": "hours"
       },
       "deadline": "2026-11-08",
       "sortOrder": 60,
-      "notes": "Added Nov 8 9:58am CT (Julian): to-do for today, Sun Nov 8. Follow-up to completed #64 (Diana email re Volt title/plates). · Nov 8 12:00 PM CT: moved to top of board per Julian (priority 2 → -1).",
+      "notes": "Added Nov 8 9:58am CT (Julian): to-do for today, Sun Nov 8. Follow-up to completed #64 (Diana email re Volt title/plates). · Nov 8 12:00 PM CT: moved to top of board per Julian (priority 2 → -1). · Dec 18, 2026 9:13 AM CT: Dec 5, 2026 9:06 PM CT: Julian said the Volt title transfer is done. Marked done Dec 18.",
       "owner": "Julian",
       "section": "NOW",
       "priority": -1,
       "category": "Must-do/household",
       "court": "mine",
-      "businessHours": true
+      "businessHours": true,
+      "completed": "2026-12-18"
     },
     {
       "id": "#50",
