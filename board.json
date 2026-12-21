@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 88,
-  "updatedAt": "2026-12-21T14:00:31Z",
+  "revision": 89,
+  "updatedAt": "2026-12-21T18:32:22Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1290,6 +1290,20 @@
       "sortOrder": 600,
       "status": "open",
       "title": "Reprint business cards with correct number 331-203-8888"
+    },
+    {
+      "id": "#89",
+      "title": "Research revocable living trust and retitling bank accounts to avoid probate",
+      "status": "open",
+      "duration": null,
+      "deadline": null,
+      "sortOrder": 610,
+      "notes": "Dec 21, 2026 12:32 PM CT: added · From YouTube Short 'Never Put Your Real Name On Your Bank Account' (https://youtube.com/shorts/lQRLGc959Cc): set up a revocable living trust (self as grantor and trustee, name successor trustee) and retitle bank accounts into the trust's name to avoid probate.",
+      "owner": "Julian",
+      "priority": 2,
+      "category": "Finance/legal",
+      "section": "NOW",
+      "court": "mine"
     }
   ]
 }
