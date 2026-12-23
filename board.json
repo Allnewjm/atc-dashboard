@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 89,
-  "updatedAt": "2026-12-21T18:32:22Z",
+  "revision": 90,
+  "updatedAt": "2026-12-23T07:14:24Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1302,6 +1302,20 @@
       "owner": "Julian",
       "priority": 2,
       "category": "Finance/legal",
+      "section": "NOW",
+      "court": "mine"
+    },
+    {
+      "id": "#90",
+      "title": "Invest Cigna HSA Bank cash balance",
+      "status": "open",
+      "duration": null,
+      "deadline": null,
+      "sortOrder": 620,
+      "notes": "Dec 23, 2026 1:14 AM CT: added · HSA balance has been sitting in cash; look into how to invest it. Cigna HSA Bank phone: 800-244-6224.",
+      "owner": "Julian",
+      "priority": 2,
+      "category": "Must-do/household",
       "section": "NOW",
       "court": "mine"
     }
