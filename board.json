@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 107,
-  "updatedAt": "2026-12-24T17:05:54Z",
+  "revision": 108,
+  "updatedAt": "2026-12-24T17:27:10Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1350,7 +1350,7 @@
     {
       "id": "#93",
       "title": "Finish timesheet today as early as possible",
-      "status": "open",
+      "status": "done",
       "duration": null,
       "deadline": "2026-12-24",
       "sortOrder": 40,
@@ -1359,7 +1359,8 @@
       "priority": 2,
       "category": "Must-do/household",
       "section": "NOW",
-      "court": "mine"
+      "court": "mine",
+      "completed": "2026-12-24"
     }
   ]
 }
