@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 122,
-  "updatedAt": "2026-12-24T23:38:05Z",
+  "revision": 123,
+  "updatedAt": "2026-12-24T23:38:06Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1457,6 +1457,20 @@
       "owner": "Julian",
       "priority": 4,
       "category": "Tech",
+      "section": "NOW",
+      "court": "mine"
+    },
+    {
+      "id": "#101",
+      "title": "Install door deadbolt (confirm if done)",
+      "status": "open",
+      "duration": null,
+      "deadline": null,
+      "sortOrder": 720,
+      "notes": "Dec 24, 2026 5:38 PM CT: added · Merged from Pending Items Dec 24, 2026. Bought; install was planned Dec 6, status unconfirmed.",
+      "owner": "Julian",
+      "priority": 3,
+      "category": "Must-do/household",
       "section": "NOW",
       "court": "mine"
     }
