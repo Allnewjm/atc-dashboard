@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 93,
-  "updatedAt": "2026-12-24T02:12:03Z",
+  "revision": 94,
+  "updatedAt": "2026-12-24T02:12:05Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -428,7 +428,7 @@
       "duration": null,
       "deadline": null,
       "sortOrder": 130,
-      "notes": "NOW · Draft Andrey or you ping cousin",
+      "notes": "NOW · Draft Andrey or you ping cousin · Dec 23, 2026 8:12 PM CT: Dec 23, 2026 reconcile: Dec 16 Bolivar credit note NCPO4929934 for COP 315,289 marked anulacion masiva of HOGAR policy 2060500431718 (the policy in the Dec 10 mora notice). Dec 18 new HOGAR invoice POL16314295 (policy 2060500431719, COP 332,439) cancelled same day by credit note NCPO4931759. Likely resolved; confirm with Julian before marking done.",
       "owner": "Google Admin / Julian",
       "section": "NOW",
       "priority": 1,
