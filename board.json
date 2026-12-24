@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 126,
-  "updatedAt": "2026-12-24T23:38:11Z",
+  "revision": 127,
+  "updatedAt": "2026-12-24T23:38:12Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1513,6 +1513,20 @@
       "owner": "Julian",
       "priority": 3,
       "category": "Must-do/household",
+      "section": "NOW",
+      "court": "mine"
+    },
+    {
+      "id": "#105",
+      "title": "Tenant line 331: Google Messages pairing",
+      "status": "open",
+      "duration": null,
+      "deadline": null,
+      "sortOrder": 760,
+      "notes": "Dec 24, 2026 5:38 PM CT: added · Merged from Pending Items Dec 24, 2026. Never set up / status unconfirmed.",
+      "owner": "Julian",
+      "priority": 3,
+      "category": "Tech",
       "section": "NOW",
       "court": "mine"
     }
