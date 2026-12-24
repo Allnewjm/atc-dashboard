@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 118,
-  "updatedAt": "2026-12-24T23:37:59Z",
+  "revision": 119,
+  "updatedAt": "2026-12-24T23:38:01Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1401,6 +1401,20 @@
       "owner": "Julian",
       "priority": 2,
       "category": "Money/bills",
+      "section": "NOW",
+      "court": "mine"
+    },
+    {
+      "id": "#97",
+      "title": "Honda minivan registration (12-26 sticker)",
+      "status": "open",
+      "duration": null,
+      "deadline": "2026-12-31",
+      "sortOrder": 680,
+      "notes": "Dec 24, 2026 5:38 PM CT: added · Merged from Pending Items Dec 24, 2026. Sticker says 12-26; no Illinois SOS renewal confirmation found in email as of Dec 23.",
+      "owner": "Julian",
+      "priority": 1,
+      "category": "Must-do/household",
       "section": "NOW",
       "court": "mine"
     }
