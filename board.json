@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 119,
-  "updatedAt": "2026-12-24T23:38:01Z",
+  "revision": 120,
+  "updatedAt": "2026-12-24T23:38:02Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1415,6 +1415,20 @@
       "owner": "Julian",
       "priority": 1,
       "category": "Must-do/household",
+      "section": "NOW",
+      "court": "mine"
+    },
+    {
+      "id": "#98",
+      "title": "Veronica's remaining lab tests",
+      "status": "open",
+      "duration": null,
+      "deadline": null,
+      "sortOrder": 690,
+      "notes": "Dec 24, 2026 5:38 PM CT: added · Merged from Pending Items Dec 24, 2026. Nov 3 biomedical researcher list still open: ultrasound first, then liver, thyroid, and others.",
+      "owner": "Julian",
+      "priority": 3,
+      "category": "Personal",
       "section": "NOW",
       "court": "mine"
     }
