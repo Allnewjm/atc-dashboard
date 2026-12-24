@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 108,
-  "updatedAt": "2026-12-24T17:27:10Z",
+  "revision": 109,
+  "updatedAt": "2026-12-24T17:27:11Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1354,7 +1354,7 @@
       "duration": null,
       "deadline": "2026-12-24",
       "sortOrder": 40,
-      "notes": "Dec 24, 2026 11:05 AM CT: added · Added Dec 24, 2026 via voice call.",
+      "notes": "Dec 24, 2026 11:05 AM CT: added · Added Dec 24, 2026 via voice call. · Dec 24, 2026 11:27 AM CT: Submitted Dec 24, 2026 ~11:27 AM CT per Julian.",
       "owner": "Julian",
       "priority": 2,
       "category": "Must-do/household",
