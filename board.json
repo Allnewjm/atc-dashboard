@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 111,
-  "updatedAt": "2026-12-24T23:25:14Z",
+  "revision": 112,
+  "updatedAt": "2026-12-24T23:27:43Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -735,17 +735,17 @@
     {
       "id": "#41",
       "title": "Medical bills",
-      "status": "parked",
-      "legacyStatus": "PARKED",
+      "status": "done",
       "duration": null,
       "deadline": null,
       "sortOrder": 310,
-      "notes": "PARKED · Dec 23, 2026 8:12 PM CT: Dec 23, 2026 reconcile: Advocate Health Care paid in full Dec 23 1:06 AM CT, $••• from the Cigna HSA (Savings x8809), LiveWell receipt. Stays parked; no check that other medical bills are clear.",
+      "notes": "PARKED · Dec 23, 2026 8:12 PM CT: Dec 23, 2026 reconcile: Advocate Health Care paid in full Dec 23 1:06 AM CT, $••• from the Cigna HSA (Savings x8809), LiveWell receipt. Stays parked; no check that other medical bills are clear. · Dec 24, 2026 5:27 PM CT: Closed per Julian on Dec 24 voice call — medical bills already taken care of.",
       "owner": "Julian",
       "section": "HOUSE / ADMIN (backlog)",
       "priority": 4,
       "category": "Money/bills",
-      "court": "parked"
+      "court": "parked",
+      "completed": "2026-12-24"
     },
     {
       "id": "#42",
