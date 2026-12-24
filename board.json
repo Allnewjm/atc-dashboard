@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 130,
-  "updatedAt": "2026-12-24T23:53:08Z",
+  "revision": 131,
+  "updatedAt": "2026-12-24T23:53:10Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1532,10 +1532,10 @@
     },
     {
       "id": "#106",
-      "title": "Check Illinois SOS standing for Belly Rucks LLC and Open Investments LLC",
+      "title": "Check IL SOS standing (Belly Rucks & Open Investments) + cancel IL Registered Office",
       "status": "open",
       "duration": null,
-      "deadline": null,
+      "deadline": "2026-12-30",
       "sortOrder": 770,
       "notes": "Dec 24, 2026 5:44 PM CT: added · Direct Illinois Secretary of State Business Entity Search: https://apps.ilsos.gov/businessentitysearch/ — Check live standing and next annual report due date for Belly Rucks LLC (file #08074933, reinstated May 20, 2026) and confirm whether Open Investments LLC is active or dissolved (last IL Registered Office payment Feb 2023; all 2026 charges failed; Aug 2026 email showed 2026 annual report incomplete). Automated lookup blocked by captcha/HTTP2. · Dec 24, 2026 5:53 PM CT: Cancel Illinois Registered Office for Open Investments LLC: log in at https://www.illinoisregisteredagent.net/client-login (likely allnewjm@gmail.com) -> Services tab -> cancel both Registered Agent Service and Renewal Service. If portal blocks cancellation over unpaid 2026 invoices (9 / python3 /workspace/atc-board-tools/board.py note 106 \"Cancel Illinois Registered Office for Open Investments LLC: log in at https://www.illinoisregisteredagent.net/client-login (likely allnewjm@gmail.com) -> Services tab -> cancel both Registered Agent Service and Renewal Service. If portal blocks cancellation over unpaid 2026 invoices ($••• / $•••), call 312-442-0270 (or email agent@illinoisregisteredagent.net). Next auto-retry on card 3313 is Dec 30, 2026. Portal link and terms are in Grok Bot chat.\" && python3 /workspace/atc-board-tools/board.py set 106 deadline=2026-12-30 \"title=Check IL SOS standing (Belly Rucks & Open Investments) + cancel IL Registered Office\" && python3 /workspace/atc-board-tools/board.py status 107 dropped --note \"Merged into #106\"77), call 312-442-0270 (or email agent@illinoisregisteredagent.net). Next auto-retry on card 3313 is Dec 30, 2026. Portal link and terms are in Grok Bot chat.",
       "owner": "Julian",
