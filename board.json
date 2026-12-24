@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 114,
-  "updatedAt": "2026-12-24T23:35:19Z",
+  "revision": 115,
+  "updatedAt": "2026-12-24T23:35:44Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -664,7 +664,7 @@
       "duration": null,
       "deadline": null,
       "sortOrder": 260,
-      "notes": "PARKED · Paid Sep 15; re-enroll when you want · Dec 24, 2026 5:35 PM CT: Dec 24, 2026 5:35 PM CT: Moved from parked to URGENT (priority 1) per Julian. Confirm whether 609 College (account A72-3140) is enrolled in AutoPay on Billtrust (Outlook Privacy.com alerts show BTS*FOXMETROWRD charging 'fox metro water 85 churchill' card ending 1517 — 0.12 Nov 10, 7.17 Dec 1 — unclear if 609 College is covered). Trying guest lookup first; full login may be needed.",
+      "notes": "PARKED · Paid Sep 15; re-enroll when you want · Dec 24, 2026 5:35 PM CT: Dec 24, 2026 5:35 PM CT: Moved from parked to URGENT (priority 1) per Julian. Confirm whether 609 College (account A72-3140) is enrolled in AutoPay on Billtrust (Outlook Privacy.com alerts show BTS*FOXMETROWRD charging 'fox metro water 85 churchill' card ending 1517 — 0.12 Nov 10, 7.17 Dec 1 — unclear if 609 College is covered). Trying guest lookup first; full login may be needed. · Dec 24, 2026 5:35 PM CT: Dec 24, 2026 5:35 PM CT: Confirmed guest lookup cannot check balance — Billtrust one-time payment page only accepts PIN + dollar amount to start a payment, with no balance shown. Full username/password sign-in required at https://secure.billtrust.com/foxmetroilwater/ig/signin.",
       "owner": "Personal Bills",
       "section": "WAITING / PARKED",
       "priority": 1,
