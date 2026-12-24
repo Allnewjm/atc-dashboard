@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 115,
-  "updatedAt": "2026-12-24T23:35:44Z",
+  "revision": 116,
+  "updatedAt": "2026-12-24T23:37:56Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1361,6 +1361,20 @@
       "section": "NOW",
       "court": "mine",
       "completed": "2026-12-24"
+    },
+    {
+      "id": "#94",
+      "title": "Claim the kids' Trump Accounts",
+      "status": "open",
+      "duration": null,
+      "deadline": null,
+      "sortOrder": 650,
+      "notes": "Dec 24, 2026 5:37 PM CT: added · Merged from Pending Items Dec 24, 2026. IRS Form 4547 authorized as parent; no Dec 31 deadline to open/claim (only 2026 $•••/child contributions have a Dec 31 cutoff).",
+      "owner": "Julian",
+      "priority": 2,
+      "category": "Money/bills",
+      "section": "NOW",
+      "court": "mine"
     }
   ]
 }
