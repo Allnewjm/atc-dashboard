@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 120,
-  "updatedAt": "2026-12-24T23:38:02Z",
+  "revision": 121,
+  "updatedAt": "2026-12-24T23:38:03Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1429,6 +1429,20 @@
       "owner": "Julian",
       "priority": 3,
       "category": "Personal",
+      "section": "NOW",
+      "court": "mine"
+    },
+    {
+      "id": "#99",
+      "title": "Tello SIM activation (order #124589248)",
+      "status": "open",
+      "duration": null,
+      "deadline": "2026-12-28",
+      "sortOrder": 700,
+      "notes": "Dec 24, 2026 5:38 PM CT: added · Merged from Pending Items Dec 24, 2026. Line has no active plan and expires Dec 29, 2026 unless activated by Dec 28. Reminder set Mon Dec 28 9 AM CT about switching Mint 8251 to Tello.",
+      "owner": "Julian",
+      "priority": 1,
+      "category": "Tech",
       "section": "NOW",
       "court": "mine"
     }
