@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 116,
-  "updatedAt": "2026-12-24T23:37:56Z",
+  "revision": 117,
+  "updatedAt": "2026-12-24T23:37:58Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1373,6 +1373,20 @@
       "owner": "Julian",
       "priority": 2,
       "category": "Money/bills",
+      "section": "NOW",
+      "court": "mine"
+    },
+    {
+      "id": "#95",
+      "title": "People-search opt-outs (Spokeo + 5 blocked sites)",
+      "status": "open",
+      "duration": null,
+      "deadline": null,
+      "sortOrder": 660,
+      "notes": "Dec 24, 2026 5:37 PM CT: added · Merged from Pending Items Dec 24, 2026. Tap Spokeo confirmation and retry 5 blocked sites; monthly routine next runs Dec 27.",
+      "owner": "Julian",
+      "priority": 3,
+      "category": "Tech",
       "section": "NOW",
       "court": "mine"
     }
