@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 127,
-  "updatedAt": "2026-12-24T23:38:12Z",
+  "revision": 128,
+  "updatedAt": "2026-12-24T23:44:52Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1527,6 +1527,20 @@
       "owner": "Julian",
       "priority": 3,
       "category": "Tech",
+      "section": "NOW",
+      "court": "mine"
+    },
+    {
+      "id": "#106",
+      "title": "Check Illinois SOS standing for Belly Rucks LLC and Open Investments LLC",
+      "status": "open",
+      "duration": null,
+      "deadline": null,
+      "sortOrder": 770,
+      "notes": "Dec 24, 2026 5:44 PM CT: added · Direct Illinois Secretary of State Business Entity Search: https://apps.ilsos.gov/businessentitysearch/ — Check live standing and next annual report due date for Belly Rucks LLC (file #08074933, reinstated May 20, 2026) and confirm whether Open Investments LLC is active or dissolved (last IL Registered Office payment Feb 2023; all 2026 charges failed; Aug 2026 email showed 2026 annual report incomplete). Automated lookup blocked by captcha/HTTP2.",
+      "owner": "Julian",
+      "priority": 2,
+      "category": "Must-do/household",
       "section": "NOW",
       "court": "mine"
     }
