@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 110,
-  "updatedAt": "2026-12-24T23:21:11Z",
+  "revision": 111,
+  "updatedAt": "2026-12-24T23:25:14Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1269,7 +1269,7 @@
       "deadline": null,
       "duration": null,
       "id": "#87",
-      "notes": "Nov 22, 2026 12:16 PM CT: added. Goal: find smart glasses with an open SDK or developer access that can be reprogrammed with Cursor or Grok Bot for experiments. Note: the fauxely.com 'AI smart glasses' ad looks like a dropship scam, so skip it.",
+      "notes": "Nov 22, 2026 12:16 PM CT: added. Goal: find smart glasses with an open SDK or developer access that can be reprogrammed with Cursor or Grok Bot for experiments. Note: the fauxely.com 'AI smart glasses' ad looks like a dropship scam, so skip it. · Dec 24, 2026 5:25 PM CT: Dec 24, 2026 5:24 PM CT: Initial research done (Brilliant Labs Halo 99, MentraOS + Mentra Live / Even Realities G2, Meta Wearables DAT 1.0, CyanBridge local-AI bridge). Expanded scope: explore two-tier Grok-to-local-AI pairing architecture where a tiny local model (on-glass NPU or paired phone) acts as always-on eyes/ears/trigger (vision, OCR, rolling buffer, privacy filter) and Grok acts as the high-level orchestrator that delegates watch rules and handles memory/tools/web.",
       "owner": "Julian",
       "priority": 3,
       "section": "HOUSE / ADMIN (backlog)",
