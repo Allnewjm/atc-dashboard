@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 109,
-  "updatedAt": "2026-12-24T17:27:11Z",
+  "revision": 110,
+  "updatedAt": "2026-12-24T23:21:11Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1322,16 +1322,17 @@
     {
       "id": "#91",
       "title": "Get gift-wrapping ribbon from Dollar Tree",
-      "status": "open",
+      "status": "done",
       "duration": null,
       "deadline": "2026-12-24",
       "sortOrder": 630,
-      "notes": "Dec 24, 2026 10:32 AM CT: added · Added Dec 24, 2026 from morning errand call; present decoration ribbon.",
+      "notes": "Dec 24, 2026 10:32 AM CT: added · Added Dec 24, 2026 from morning errand call; present decoration ribbon. · Dec 24, 2026 5:21 PM CT: Removed per Julian on Dec 24 voice call.",
       "owner": "Julian",
       "priority": 2,
       "category": "Must-do/household",
       "section": "NOW",
-      "court": "mine"
+      "court": "mine",
+      "completed": "2026-12-24"
     },
     {
       "id": "#92",
