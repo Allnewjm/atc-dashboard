@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 131,
-  "updatedAt": "2026-12-24T23:53:10Z",
+  "revision": 132,
+  "updatedAt": "2026-12-24T23:53:16Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1547,16 +1547,17 @@
     {
       "id": "#107",
       "title": "Cancel Illinois Registered Office services for Open Investments LLC",
-      "status": "open",
+      "status": "done",
       "duration": null,
       "deadline": "2026-12-30",
       "sortOrder": 780,
-      "notes": "Dec 24, 2026 5:52 PM CT: added · Log in at https://www.illinoisregisteredagent.net/client-login (likely allnewjm@gmail.com) -> Services tab -> cancel both Registered Agent Service and Renewal Service. If portal blocks cancellation over unpaid 2026 invoices (9 / python3 /workspace/atc-board-tools/board.py add \"Cancel Illinois Registered Office services for Open Investments LLC\" --status open --deadline 2026-12-30 --note \"Log in at https://www.illinoisregisteredagent.net/client-login (likely allnewjm@gmail.com) -> Services tab -> cancel both Registered Agent Service and Renewal Service. If portal blocks cancellation over unpaid 2026 invoices ($••• / $•••), call 312-442-0270 (or email agent@illinoisregisteredagent.net). Next auto-retry on card 3313 is Dec 30, 2026. Portal link and terms are in Grok Bot chat.\"77), call 312-442-0270 (or email agent@illinoisregisteredagent.net). Next auto-retry on card 3313 is Dec 30, 2026. Portal link and terms are in Grok Bot chat.",
+      "notes": "Dec 24, 2026 5:52 PM CT: added · Log in at https://www.illinoisregisteredagent.net/client-login (likely allnewjm@gmail.com) -> Services tab -> cancel both Registered Agent Service and Renewal Service. If portal blocks cancellation over unpaid 2026 invoices (9 / python3 /workspace/atc-board-tools/board.py add \"Cancel Illinois Registered Office services for Open Investments LLC\" --status open --deadline 2026-12-30 --note \"Log in at https://www.illinoisregisteredagent.net/client-login (likely allnewjm@gmail.com) -> Services tab -> cancel both Registered Agent Service and Renewal Service. If portal blocks cancellation over unpaid 2026 invoices ($••• / $•••), call 312-442-0270 (or email agent@illinoisregisteredagent.net). Next auto-retry on card 3313 is Dec 30, 2026. Portal link and terms are in Grok Bot chat.\"77), call 312-442-0270 (or email agent@illinoisregisteredagent.net). Next auto-retry on card 3313 is Dec 30, 2026. Portal link and terms are in Grok Bot chat. · Dec 24, 2026 5:53 PM CT: Merged into #106",
       "owner": "Julian",
       "priority": 2,
       "category": "Must-do/household",
       "section": "NOW",
-      "court": "mine"
+      "court": "mine",
+      "completed": "2026-12-24"
     }
   ]
 }
