@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 97,
-  "updatedAt": "2026-12-24T02:12:13Z",
+  "revision": 98,
+  "updatedAt": "2026-12-24T02:12:14Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -347,7 +347,7 @@
       "duration": null,
       "deadline": "2026-12-01",
       "sortOrder": 70,
-      "notes": "Moved to top Nov 5 CT (Julian). · THIS WEEK (recurring) · 85 Churchill Ln · pay manually at the start of each month · PNC loan x1490 · Oct paid Oct 5 ($•••, PNC confirmed) · reminder set for the 1st at 9:01am CT · next: Dec 1 · Nov 8 CT: Nov paid ($•••, PNC confirmed Nov 6); rolled to Dec per Julian, parked until Dec 1.",
+      "notes": "Moved to top Nov 5 CT (Julian). · THIS WEEK (recurring) · 85 Churchill Ln · pay manually at the start of each month · PNC loan x1490 · Oct paid Oct 5 ($•••, PNC confirmed) · reminder set for the 1st at 9:01am CT · next: Dec 1 · Nov 8 CT: Nov paid ($•••, PNC confirmed Nov 6); rolled to Dec per Julian, parked until Dec 1. · Dec 23, 2026 8:12 PM CT: Dec 23, 2026 reconcile: PNC alert Dec 7 received December mortgage payment of $••• on loan x1490. Next is Jan 1.",
       "owner": "Julian",
       "section": "WAITING / PARKED",
       "priority": 0,
