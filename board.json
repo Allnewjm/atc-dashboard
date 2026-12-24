@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 117,
-  "updatedAt": "2026-12-24T23:37:58Z",
+  "revision": 118,
+  "updatedAt": "2026-12-24T23:37:59Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1387,6 +1387,20 @@
       "owner": "Julian",
       "priority": 3,
       "category": "Tech",
+      "section": "NOW",
+      "court": "mine"
+    },
+    {
+      "id": "#96",
+      "title": "TKH balance payoff + trust replenishment",
+      "status": "open",
+      "duration": null,
+      "deadline": null,
+      "sortOrder": 670,
+      "notes": "Dec 24, 2026 5:37 PM CT: added · Merged from Pending Items Dec 24, 2026. Clio Dec 23 notice shows $••• remaining (next $••• due Jan 10, 2027); TKH also re-sent $••• trust replenishment request #12374 on Dec 20.",
+      "owner": "Julian",
+      "priority": 2,
+      "category": "Money/bills",
       "section": "NOW",
       "court": "mine"
     }
