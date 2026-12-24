@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 121,
-  "updatedAt": "2026-12-24T23:38:03Z",
+  "revision": 122,
+  "updatedAt": "2026-12-24T23:38:05Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1442,6 +1442,20 @@
       "notes": "Dec 24, 2026 5:38 PM CT: added · Merged from Pending Items Dec 24, 2026. Line has no active plan and expires Dec 29, 2026 unless activated by Dec 28. Reminder set Mon Dec 28 9 AM CT about switching Mint 8251 to Tello.",
       "owner": "Julian",
       "priority": 1,
+      "category": "Tech",
+      "section": "NOW",
+      "court": "mine"
+    },
+    {
+      "id": "#100",
+      "title": "Samsung A36 at FlexEmarket (confirm if superseded by Z Flip 6)",
+      "status": "parked",
+      "duration": null,
+      "deadline": null,
+      "sortOrder": 710,
+      "notes": "Dec 24, 2026 5:38 PM CT: added · Merged from Pending Items Dec 24, 2026. On hold, nothing ordered; Dec 23 Galaxy Z Flip 6 from Tech For Less (order TFL4630) may replace this. Needs Julian's OK to close.",
+      "owner": "Julian",
+      "priority": 4,
       "category": "Tech",
       "section": "NOW",
       "court": "mine"
