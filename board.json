@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 101,
-  "updatedAt": "2026-12-24T02:12:21Z",
+  "revision": 102,
+  "updatedAt": "2026-12-24T02:12:22Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1312,7 +1312,7 @@
       "duration": null,
       "deadline": null,
       "sortOrder": 620,
-      "notes": "Dec 23, 2026 1:14 AM CT: added · HSA balance has been sitting in cash; look into how to invest it. Cigna HSA Bank phone: 800-244-6224.",
+      "notes": "Dec 23, 2026 1:14 AM CT: added · HSA balance has been sitting in cash; look into how to invest it. Cigna HSA Bank phone: 800-244-6224. · Dec 23, 2026 8:12 PM CT: Dec 23, 2026 reconcile: Advocate bill $••• paid from this HSA Dec 23 1:06 AM CT. Julian said about $••• cash later on Dec 23. Replacement HSA card still needed (reminder fired Dec 23 9:01 AM CT).",
       "owner": "Julian",
       "priority": 2,
       "category": "Must-do/household",
