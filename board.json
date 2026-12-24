@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 99,
-  "updatedAt": "2026-12-24T02:12:17Z",
+  "revision": 100,
+  "updatedAt": "2026-12-24T02:12:18Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -474,7 +474,7 @@
       "duration": null,
       "deadline": null,
       "sortOrder": 120,
-      "notes": "Added by Julian Oct 25",
+      "notes": "Added by Julian Oct 25 · Dec 23, 2026 8:12 PM CT: Dec 23, 2026 reconcile: Illinois Registered Office asked again Dec 21 for Open Investments LLC annual report details (due Feb 28, 2027); payment-failure notices Dec 5 and Dec 10. No completion evidence.",
       "owner": "Julian",
       "section": "NOW",
       "priority": 1,
