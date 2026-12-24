@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 112,
-  "updatedAt": "2026-12-24T23:27:43Z",
+  "revision": 113,
+  "updatedAt": "2026-12-24T23:35:17Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -660,17 +660,16 @@
     {
       "id": "#32",
       "title": "Billtrust AutoPay (Fox Metro)",
-      "status": "parked",
-      "legacyStatus": "PARKED",
+      "status": "open",
       "duration": null,
       "deadline": null,
       "sortOrder": 260,
       "notes": "PARKED · Paid Sep 15; re-enroll when you want",
       "owner": "Personal Bills",
       "section": "WAITING / PARKED",
-      "priority": 4,
+      "priority": 1,
       "category": "Money/bills",
-      "court": "parked"
+      "court": "mine"
     },
     {
       "id": "#33",
