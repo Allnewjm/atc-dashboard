@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 132,
-  "updatedAt": "2026-12-24T23:53:16Z",
+  "revision": 133,
+  "updatedAt": "2026-12-25T00:02:33Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1495,7 +1495,7 @@
       "duration": null,
       "deadline": null,
       "sortOrder": 740,
-      "notes": "Dec 24, 2026 5:38 PM CT: added · Merged from Pending Items Dec 24, 2026. Needs long plastic snap-in retainer strips (not turn buttons). Guides: https://www.youtube.com/watch?v=tiSTeJLikZI and https://larsondoors.com/project-center/how-to-remove-a-storm-door-glass-panel.",
+      "notes": "Dec 24, 2026 5:38 PM CT: added · Merged from Pending Items Dec 24, 2026. Needs long plastic snap-in retainer strips (not turn buttons). Guides: https://www.youtube.com/watch?v=tiSTeJLikZI and https://larsondoors.com/project-center/how-to-remove-a-storm-door-glass-panel. · Dec 24, 2026 6:02 PM CT: Ordered Dec 24, 2026: Prime-Line Parts order #12822 (SKU P 7853, 1 carton of 25 x 72\" gray rigid vinyl snap-in retainer strips, python3 /workspace/atc-board-tools/board.py note 103 \"Ordered Dec 24, 2026: Prime-Line Parts order #12822 (SKU P 7853, 1 carton of 25 x 72\\\" gray rigid vinyl snap-in retainer strips, $••• total on Discover 2095, Standard Ground to 609 College Ave Apt 2). Install once delivered.\"2.89 total on Discover 2095, Standard Ground to 609 College Ave Apt 2). Install once delivered.",
       "owner": "Julian",
       "priority": 3,
       "category": "Must-do/household",
