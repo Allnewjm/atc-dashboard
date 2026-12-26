@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 136,
-  "updatedAt": "2026-12-26T21:51:19Z",
+  "revision": 137,
+  "updatedAt": "2026-12-26T22:09:27Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1412,7 +1412,7 @@
       "duration": null,
       "deadline": "2026-12-31",
       "sortOrder": 680,
-      "notes": "Dec 24, 2026 5:38 PM CT: added · Merged from Pending Items Dec 24, 2026. Sticker says 12-26; no Illinois SOS renewal confirmation found in email as of Dec 23.",
+      "notes": "Dec 24, 2026 5:38 PM CT: added · Merged from Pending Items Dec 24, 2026. Sticker says 12-26; no Illinois SOS renewal confirmation found in email as of Dec 23. · Dec 26, 2026 4:09 PM CT: Dec 26, 2026 4:09 PM CT: Confirmed 2012 Honda Odyssey (VIN 5FNRL5H68CB046394, plate FZ34798). GEICO policy 6245-16-07-56 (under Nidia Y Alonso) AutoPay current (0.68 paid Dec 23, next 0.64 Jan 23). Need Registration ID & PIN from glove-box registration card / renewal notice (or call IL SOS 800-252-8980) to renew online.",
       "owner": "Julian",
       "priority": 1,
       "category": "Must-do/household",
