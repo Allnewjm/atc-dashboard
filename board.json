@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 138,
-  "updatedAt": "2026-12-27T21:40:51Z",
+  "revision": 139,
+  "updatedAt": "2026-12-27T21:40:53Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1436,7 +1436,7 @@
     {
       "id": "#99",
       "title": "Tello SIM activation (order #124589248)",
-      "status": "open",
+      "status": "done",
       "duration": null,
       "deadline": "2026-12-28",
       "sortOrder": 700,
@@ -1445,7 +1445,8 @@
       "priority": 1,
       "category": "Tech",
       "section": "NOW",
-      "court": "mine"
+      "court": "mine",
+      "completed": "2026-12-27"
     },
     {
       "id": "#100",
