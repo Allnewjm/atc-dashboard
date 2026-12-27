@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 137,
-  "updatedAt": "2026-12-26T22:09:27Z",
+  "revision": 138,
+  "updatedAt": "2026-12-27T21:40:51Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1440,7 +1440,7 @@
       "duration": null,
       "deadline": "2026-12-28",
       "sortOrder": 700,
-      "notes": "Dec 24, 2026 5:38 PM CT: added · Merged from Pending Items Dec 24, 2026. Line has no active plan and expires Dec 29, 2026 unless activated by Dec 28. Reminder set Mon Dec 28 9 AM CT about switching Mint 8251 to Tello.",
+      "notes": "Dec 24, 2026 5:38 PM CT: added · Merged from Pending Items Dec 24, 2026. Line has no active plan and expires Dec 29, 2026 unless activated by Dec 28. Reminder set Mon Dec 28 9 AM CT about switching Mint 8251 to Tello. · Dec 27, 2026 3:40 PM CT: Dec 27, 2026: Julian confirmed Tello SIM activated; hourly Dec 27 reminder deleted.",
       "owner": "Julian",
       "priority": 1,
       "category": "Tech",
