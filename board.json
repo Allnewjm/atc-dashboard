@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 140,
-  "updatedAt": "2026-12-28T00:02:29Z",
+  "revision": 141,
+  "updatedAt": "2026-12-28T00:02:31Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -517,8 +517,7 @@
     {
       "id": "#48",
       "title": "Order new glasses for Jacob and Juliana",
-      "status": "parked",
-      "legacyStatus": "PARKED",
+      "status": "done",
       "duration": null,
       "deadline": "2026-11-05",
       "sortOrder": 170,
@@ -527,7 +526,8 @@
       "section": "WAITING / PARKED",
       "priority": 2,
       "category": "Kids",
-      "court": "mine"
+      "court": "mine",
+      "completed": "2026-12-27"
     },
     {
       "id": "#43",
