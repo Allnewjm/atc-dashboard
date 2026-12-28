@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 141,
-  "updatedAt": "2026-12-28T00:02:31Z",
+  "revision": 142,
+  "updatedAt": "2026-12-28T00:02:35Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -1384,7 +1384,7 @@
       "duration": null,
       "deadline": null,
       "sortOrder": 660,
-      "notes": "Dec 24, 2026 5:37 PM CT: added · Merged from Pending Items Dec 24, 2026. Tap Spokeo confirmation and retry 5 blocked sites; monthly routine next runs Dec 27.",
+      "notes": "Dec 24, 2026 5:37 PM CT: added · Merged from Pending Items Dec 24, 2026. Tap Spokeo confirmation and retry 5 blocked sites; monthly routine next runs Dec 27. · Dec 27, 2026 6:02 PM CT: Dec 27, 2026 6:02 PM CT: BeenVerified verification email arrived 4:15 AM CT (unread in Gmail, 'Action required: Review and verify your opt-out request'); verification page is behind a Cloudflare check, so it still needs the link clicked in a browser. MyLife replied 3:12 PM CT confirming the account and profiles were deleted (allow 3-5 business days).",
       "owner": "Julian",
       "priority": 3,
       "category": "Tech",
