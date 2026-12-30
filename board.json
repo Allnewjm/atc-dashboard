@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 147,
-  "updatedAt": "2026-12-29T22:17:39Z",
+  "revision": 148,
+  "updatedAt": "2026-12-30T03:00:23Z",
   "label": "Julian (private)",
   "generated": "2026-11-12T00:19",
   "today": "2026-11-05",
@@ -398,7 +398,7 @@
       },
       "deadline": "2026-10-16",
       "sortOrder": 100,
-      "notes": "NOW · WHY TOP: blocks #39 taxes, which block #18 divorce package (Julian, Oct 15) · Grok Bot pulls them from the Menards account under allnewjm@hotmail.com; needs Julian's sign-in, the years, and the cards used; tap-to-pay purchases need the store kiosk",
+      "notes": "NOW · WHY TOP: blocks #39 taxes, which block #18 divorce package (Julian, Oct 15) · Grok Bot pulls them from the Menards account under allnewjm@hotmail.com; needs Julian's sign-in, the years, and the cards used; tap-to-pay purchases need the store kiosk · Dec 29, 2026 9:00 PM CT: Dec 29: all 2025 Menards receipts pulled from menards.com for 4 cards: 46 receipts, $•••. 2026 also pulled: 25 receipts, $•••. Zips are in /workspace/menards-2025-receipts. Next: send to Amjad.",
       "owner": "Grok Bot / Julian",
       "section": "NOW",
       "priority": 1,
